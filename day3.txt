@@ -1,0 +1,59 @@
+day 4
+
+site resiliency and data recovery protocol/procedure
+ - protect gov't data
+
+task1: redundancy & high availability (HA)
+	- site replication
+	- clustering failover
+	- multiple geographoc location
+lab1: prepare server for redundancy and HA
+	failover clustering + correct backup procedure
+	run cmd
+	run powershell
+	set-netfirewallprofile -name public,private,domain -enabled false
+
+Rule 1 in DP: 321 rule
+	- 3 copies of important data (production + 2 backups) (cisco, FTP, )
+
+3 types of backup: full, incremental, differential
+	- veamm, backup exec, emc, veritas (software)
+	- backup server, windows backup, backula
+
+it's not backup if it can't be restored.
+best practice: DATA IS GOLD, protect it
+
+SAN (storage area network) - iscsi
+NAS (network attached storage) - smb/cifs/nfs
+
+task 3: 
+
+bridge identifiers:
+
+24576 -
+32768 - default/unprotected
+28+++
+
+
+how to know if a hacker pinged ur IP address: run cmd > type netstat -s -p tcp > enter
+how to check if port is open or hackable: run cmd > ping website > type nmap -v "website"
+how to steal someone's drive C: run cmd > type net use x: \\10.v.1.10\c$
+
+-- OWASP (open-web application security project)
+ > non-profit community dedicated to improving software security
+ > helps identify the most crucial vulnerabilities
+
+
+1) broken access control - app fails to properly enforce restrictions on what users can do or access
+2) cryptographic failures - happens when sensitive info isn't properly protected in storage or transmission
+3) sql injection - when untrusted data is sent to an interpreter; attacker injects malicious code 
+4) insecure design - refers to weaknesses in the way an application's logic, workflows or business rules are created
+5) security misconfiguration - 
+6) vulnerable & outdated components
+7)
+8) 
+9)
+10) server-side request forgery
+
+sudo docker run -d --name juice -p
+3000:3000 bkimminich/juice-shop
