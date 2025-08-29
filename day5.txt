@@ -1,0 +1,67 @@
+day 5 - 
+
+in cybersec implementation:
+
+if it cant be measured, it cant be improved
+it not documented, it never happened
+
+Queues or SOC levels
+
+	Tier 1 - Alert Analyst
+	role: 1st line of defense
+	resp: monitor SIEM dashboards, edr and other alerting tools
+	skills: basic understanding of security concepts, logs
+
+	Tier 2 - Incident Responder
+	role: perform deep-dive analysis on suspicious activity
+	resp: correlate data across logs, endpoints and network tools
+	    : contain threats
+	skills: strong forensic
+
+	Tier 3 - Threat Hunter / Forensics Expert
+	role: proactive defender, 5-10 yrs experience
+	resp: hunt for undetected threats using advanced tools and hypotheses
+	    : perform forensic analysis (disk, memory, packet captures)
+	    : reverse engineer malware if needed
+	    : improve detection rules
+	skills: deep threat intelligence, malware analysis, scripting
+
+	Tier 4 - SOC Engineer / Architect
+	role: builds and maintains the SOC infra
+	resp: manage and tune SIEM, SOAR, EDR, IDS/IPS, etc.
+	    : automate workflows
+	    : ensure log sources are correctly ingested and parsed
+	skills: systems integrations, scripting/architecture, sec tools eng'g
+
+	Tier 5 - SOC Manager / CISO / Threat Intelligence Lead
+	role: strategic leadership and oversight
+	resp: oversee all SOC operations and KPIs
+	    : communicate risks and incidents to executive leadership
+	    : set policies, compliance alignment
+	    : coordinate red/blue team exercises
+	    : manage threat intelligence program
+
+SOC services outsourced
+
+1. Threat Monitoring  & Detection
+2. Incident Response & Containment
+3. Digital Forensics & Evidence Collection
+4. Malware & Threat Analysis
+5. Post-Incident Reporting & Threat Intelligence
+
+SOC-DFIR Service-Level Agreements (SLA):
+1. MTTD - Mean Time to Detect
+2. MTTR - Mean Time to Respond
+3. MTTC - Mean Time to Close
+
+Private IP addresses - hidden from the internet
+10.xxx
+172.16.xx
+192.168.xx
+
+HOW TO BE A SOC ANALYST
+	req't: 
+		1. VMWare Workstation
+			- image of firewall (sophos, palo alto, fortinet.ova)
+			- image of kali linux, win server, soc incident response
+			- image of cisco router & cisco switch
